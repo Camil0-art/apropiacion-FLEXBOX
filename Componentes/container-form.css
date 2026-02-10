@@ -1,0 +1,55 @@
+.container-fom{
+    width: 80%;
+    margin: 0px auto;
+    margin-top: 100px;
+    padding: 30px;
+    border: 1px solid gray;
+    background-color: #217fcc;
+}
+
+h3{
+    margin: 0px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.caja{
+    display: flex;
+    margin: 5px 0px;
+}
+
+.caja label {
+    flex-basis: 80px;
+}
+
+.caja input{
+    flex: 1;
+    padding: 5px;
+}
+
+.caja input:focus{
+    outline: none;
+    border-bottom: 3px solid rgb(09, 149, 255);
+}
+
+button{
+    background-color: #007adf;
+    color: aliceblue;
+    border: none;
+    margin-top: 5px;
+    padding: 6px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all ease 1000ms;
+}
+
+button:hover{
+    background-color: #007adf;
+}
+
